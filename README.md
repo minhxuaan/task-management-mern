@@ -1,6 +1,7 @@
 # task-management-mern
 
-# Giới thiệu 
+Dự án **Xây dựng website quản lý công việc (Task Management)** được phát triển theo mô hình **MERN Stack (MongoDB, Express, React, Node.js)**.
+Ứng dụng cho phép người dùng: 
 - Đăng ký/ đăng nhập tài khoản
 - Quản lý danh sách công việc cá nhân
 - Thêm, hiển thị, xoá task
@@ -8,34 +9,50 @@
 - Chỉ người dùng mới truy cập được Dash
 - Hỗ trợ Logout, bảo vệ route
 
-# Công nghệ sử dụng:
-# # Backend:
-- Nodejs + Expressjs
-- MongoDB
-- JWT
-- Bcrypt
+# Demo login 
+Đăng nhập bằng tài khoản demo có sẵn:
+Email: demo@gmail.com
+Password: demo
 
-# # Frontend:
-- React (Vite)
-- Axios (gọi API)
-- React Router DOM (Điều hướng và bảo vệ route)
+Nếu không đăng nhập được, hãy chạy lệnh sau để tạo lại tài khoản demo trong MongoDB local:
 
-# Tài khoản test:
-Email: 123@gmail.com
-Pass: 123456@
+```bash
+npm run seed
 
-# Run pjr:
-- git clone
-- cd 
+1. Clone prj
+git clone https://github.com/minhxuaan/task-management-mern.git
+cd task-management-mern
 
-# # Run backend:
-- cd BackEnd
-- npm install 
-- npx nodemon server.js
+2 Run Backend
+cd BackEnd
+npm install
+npm run seed     # tạo tài khoản demo trong MongoDB local
+npm start
 
-# # RUn frontend:
-- cd frontend
-- npm install
-- npm run dev
+3 Run Frontend
+cd BackEnd
+npm install
+npm run seed     # tạo tài khoản demo trong MongoDB local
+npm start
 
-# # # http://localhost:5173/
+4 Cấu trúc thư mục
+Task/
+│
+├── BackEnd/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── seed.js
+│   ├── server.js
+│   ├── package.json
+│   ├── .env.example
+│   └── ...
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+└── README.md
