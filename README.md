@@ -44,7 +44,7 @@ Task/
 │   ├── routes/
 │   ├── middleware/
 │   ├── seed.js
-│   ├── server.js
+│   ├── index.js
 │   ├── package.json
 │   ├── .env.example
 │   └── ...
